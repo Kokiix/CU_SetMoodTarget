@@ -1,4 +1,5 @@
 using BepInEx;
+using BepInEx.Configuration;
 using HarmonyLib;
 
 namespace SetMoodTarget;
@@ -7,9 +8,11 @@ namespace SetMoodTarget;
 public class SetMoodTargetPlugin : BaseUnityPlugin
 {
     private static readonly Harmony Harmony = new(MyPluginInfo.PLUGIN_GUID);
+    internal static ConfigFile PluginConfig;
 
     private void Awake()
     {
+        PluginConfig = Config;
         Harmony.PatchAll();
     }
 
