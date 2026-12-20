@@ -1,0 +1,10 @@
+{
+  "changelog": {
+    "linkTemplates": {
+      "commitLink": "https://github.com/Kokiix/CU_SetMoodTrendValue/commit/{commitSha}",
+      "issueLink": "https://github.com/Kokiix/CU_SetMoodTrendValue/issues/{issue}",
+      "prLink": "https://github.com/Kokiix/CU_SetMoodTrendValue/pull/{pr}",
+      "versionTagLink": "https://github.com/Kokiix/CU_SetMoodTrendValue/compare/{previousTag}...{currentTag}"
+    }
+  }
+}
